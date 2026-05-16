@@ -1,0 +1,281 @@
+@media (max-width:1200px) {
+    .inner_2 {
+        gap: 55px;
+        max-width: 770px;
+    }
+
+    .cap_letters {
+        font-size: 90px;
+    }
+
+    .inner_3 {
+        grid-template-columns: 150px 150px 150px 150px 150px;
+        row-gap: 20px;
+        column-gap: 20px;
+        margin-bottom: 80px;
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 80px;
+        margin-bottom: 50px;
+    }
+
+    .inner_4 img {
+        width: 485px;
+        height: 485px;
+        margin: 0 auto;
+    }
+
+    .inner_4 {
+        max-width: 970px;
+        width: 100%;
+        gap: 4px;
+    }
+
+
+    .background_clr {
+        width: 485px;
+        height: 485px;
+    }
+
+    .mission_heading {
+        font-size: 15px;
+        margin-bottom: 25px;
+    }
+
+    .mission_text {
+        font-size: 30px;
+    }
+
+    .cap_letters_1 {
+        font-size: 145px;
+    }
+
+    .pallete_btn {
+        width: 135px;
+        height: 41px;
+    }
+
+    .background_clr_1{
+        width: 485px;
+        height: 485px;
+    }
+
+    .on_text {
+        font-size: 55px;
+    }
+
+    .shop_sample {
+        width: 155px;
+        height: 41px;
+    }
+
+    .inner_5 img {
+        width: 485px;
+        object-fit: cover;
+        height: 485px;
+        background-size: cover;
+    }
+
+    .inner_5 {
+        max-width: 970px;
+    }
+
+    .inner_6 {
+
+    }
+
+    .dif_colors {
+        width: 500px;
+        height: 500px;
+        background-size: cover;
+    }
+
+    .color_box {
+        width: 100%; 
+        height:100%;
+    }
+
+    .bg {
+
+    }
+
+    .circle {
+        width: auto;
+        height: auto;
+    }
+
+    .script_for_clrs {
+        width: 475px;
+        height: 475px;
+    }
+    
+    .inner_8 {
+        width: 990px;
+        height: 155px;
+    }
+
+    .divider_3 {
+        max-width: 985px;
+    }
+
+    .divider_1 {
+        max-width: 985px;
+    }
+
+    .divider {
+        max-width: 985px;
+    }
+
+    .inner_8 img {
+        width: 825px;
+        height: 140px; 
+        display: flex;
+        justify-content: center;
+        margin: 0 auto;  
+        margin-bottom: 25px;
+    }
+
+    .trms {
+        display: flex;
+        justify-content: center;
+    }
+
+    .final_shit {
+        gap: 40px
+
+    }
+
+    .section_sd {
+        font-size: 13px;
+    }
+    
+    .section_hd {
+        font-size: 14px;
+    }
+
+    .final_script {
+        font-size: 50px;
+    }
+
+    .final_text {
+        font-size: 11px;
+        margin-top: 37px;
+        font-weight: 500;
+    }
+
+    .trm_1 {
+        font-size: 18px;
+    }
+
+    .space_contacts {
+        font-weight: 500;
+        font-size: 11px;
+    }
+
+
+
+}
+
+@media (max-width:992px) {
+    .nav_link {
+        font-size: 17px;
+        font-weight: 500;
+    }
+    .intro_text {
+        font-size: 65px;
+    }
+
+    .inner_2 {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 1fr 1fr;
+        column-gap: 15px;
+        row-gap: 15px;
+        margin: 0 auto;
+        margin-bottom: 50px;
+    }
+
+    .inner_3 {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+
+    .inner_4 {
+        max-width: 770px;
+        width: 100%;
+    }
+
+    .inner_4 .back_1 {
+        width: 350px;
+        height: 350px;
+    }
+
+    .inner_4 .background_clr {
+        width: 350px;
+        height: 350px;
+    }
+
+    .on_text {
+        font-size: 38px;
+    }
+
+    .mission_heading {
+        font-size: 20px;
+        margin-bottom: 20px;
+    }
+
+    .divider {
+        width: 765px;
+    }
+
+    .mission_text {
+        margin-bottom: 60px;
+    }
+
+    .back_1 {
+        
+    }
+
+    .cap_letters_1 {
+        font-size: 105px;
+    }
+
+    .sep_letter {
+        font-size: 23px;   
+    }
+
+    .pallete_btn {
+        font-size: 19px;
+        width: 195px;
+        height: 75px;
+    }
+
+/* SEP */
+
+    .inner_5 {
+        max-width: 770px;
+        width: 100%;
+        margin: 0 auto;
+    }
+
+    .inner_5 .back_2 {
+        width: 350px;
+        height: 350px;
+    }
+
+    .inner_5 .background_clr_1 {
+        width: 350px;
+        height: 350px;
+    }
+
+
+}
+
+@media (max-width:768px) {}
+
+@media (max-width:576px) {
+
+}
+
+@media (max-width:390px) {
+
+}
